@@ -27,6 +27,29 @@
     },
     {
       "author": "accentx",
+      "description": "Starter for spec-driven building: decisions, epics, features, bugs and a glossary, each checked by a document model.",
+      "homepage": "https://accentcms.dev",
+      "latest_version": "0.1.0",
+      "license": "MIT",
+      "name": "spec-driven-agents",
+      "pricing": {
+        "model": "free"
+      },
+      "repository": "https://github.com/AccentCMS/template-spec-driven-agents",
+      "tags": [
+        "specs",
+        "adr",
+        "documentation",
+        "starter"
+      ],
+      "trust": "official",
+      "updated_at": "2026-12-28T13:00:23Z",
+      "versions": [
+        "0.1.0"
+      ]
+    },
+    {
+      "author": "accentx",
       "description": "Minimal starter project with home, blog and events sections.",
       "homepage": "https://accentcms.dev",
       "latest_version": "1.0.0",
@@ -48,7 +71,6 @@
       ]
     }
   ],
-  "generated_at": "2026-11-08T20:37:12Z",
-  "index_signature": "eyJ0eXAiOiJKV1QiLCJhbGciOiJFZERTQSJ9.eyJkb2MiOiI3NWE3NmEwMjQ0MGY0Yzk1ZTUyNmJiNTMyNWI1MDM5NWZhYWNlZWU0MTQ4YzQ0ODE4NGNhZmU2OWExN2IzNDkyIn0.kjLPp4cdvTsS1voYsYNi1t9IZJUyqHjphXsjKSZrdkurJeTTgE0rxwjFCkFQIaaUr-bASNGX2g5rBy2dUqrbBw",
+  "generated_at": "2026-12-28T13:03:02Z",
   "kind": "template"
 }
