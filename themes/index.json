@@ -45,6 +45,12 @@
       "updated_at": "2026-12-28T13:00:23Z",
       "versions": [
         "0.1.0"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/AccentCMS/template-spec-driven-agents/cb601b54d8e30356f5f9c2d41cf308bec3b41730/docs/screenshots/features.png",
+        "https://raw.githubusercontent.com/AccentCMS/template-spec-driven-agents/cb601b54d8e30356f5f9c2d41cf308bec3b41730/docs/screenshots/epic.png",
+        "https://raw.githubusercontent.com/AccentCMS/template-spec-driven-agents/cb601b54d8e30356f5f9c2d41cf308bec3b41730/docs/screenshots/glossary.png",
+        "https://raw.githubusercontent.com/AccentCMS/template-spec-driven-agents/cb601b54d8e30356f5f9c2d41cf308bec3b41730/docs/screenshots/bugs-dark.png"
       ]
     },
     {
@@ -74,6 +80,5 @@
     }
   ],
   "generated_at": "2026-12-28T13:03:02Z",
-  "index_signature": "eyJ0eXAiOiJKV1QiLCJhbGciOiJFZERTQSJ9.eyJkb2MiOiJjNzQwOWJmOGY0NzBmYWNiNzhkYTc1ZjgzOTc1ZjFmNDVmMTM0MDM4OWIwMDRkMjUyZDlkZmQzMmE4NTE2ZjFiIn0.LptKOcz0buI6mSviCEMalssuz3_g4rlqL7i9PP9FQwUycA5CtijYpFzbuf3w_5cFBQrLeOH3utw6ly1HjKSsDQ",
   "kind": "theme"
 }
