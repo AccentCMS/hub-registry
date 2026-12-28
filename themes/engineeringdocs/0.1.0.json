@@ -1,20 +1,21 @@
 {
+  "accent_version": ">=0.30.0",
+  "artifact": {
+    "checksum": "sha256:3ed867c8e2d1ee5e1af03244bee07068e2d9e83bc1f20f53c2582d8f0c66fd54",
+    "size_bytes": 57560,
+    "url": "https://github.com/AccentCMS/template-spec-driven-agents/releases/download/v0.1.0/engineeringdocs-0.1.0.tar.gz"
+  },
+  "author": "accentx",
   "contract_version": 2,
+  "distribution": "registry",
+  "entry_signature": "eyJ0eXAiOiJKV1QiLCJhbGciOiJFZERTQSJ9.eyJkb2MiOiI0Y2U2MGJiMDRhOTk5MThhYzA3YTdhYzEyMDRjY2QyN2JjNzkzMDEwODQxY2I3ZTMwY2NjOTNmZWVmY2IwYTZhIn0.ZRX7-w0vf9Wh6c1gL99s6rQZm9FvLruLQVRD97etds_si3JCNFriY2JljONJyWPkr_immWHFhOFlbESOicxkDQ",
   "kind": "theme",
   "name": "engineeringdocs",
-  "version": "0.1.0",
-  "accent_version": ">=0.30.0",
-  "published_at": "2026-12-28T13:00:23Z",
-  "trust": "official",
-  "author": "accentx",
-  "distribution": "registry",
-  "artifact": {
-    "url": "https://github.com/AccentCMS/template-spec-driven-agents/releases/download/v0.1.0/engineeringdocs-0.1.0.tar.gz",
-    "checksum": "sha256:3ed867c8e2d1ee5e1af03244bee07068e2d9e83bc1f20f53c2582d8f0c66fd54",
-    "size_bytes": 57560
-  },
   "pricing": {
     "model": "free"
   },
+  "published_at": "2026-12-28T13:00:23Z",
+  "trust": "official",
+  "version": "0.1.0",
   "yanked": false
 }
