@@ -36,6 +36,12 @@
         "model": "free"
       },
       "repository": "https://github.com/AccentCMS/template-spec-driven-agents",
+      "screenshots": [
+        "https://raw.githubusercontent.com/AccentCMS/template-spec-driven-agents/cb601b54d8e30356f5f9c2d41cf308bec3b41730/docs/screenshots/features.png",
+        "https://raw.githubusercontent.com/AccentCMS/template-spec-driven-agents/cb601b54d8e30356f5f9c2d41cf308bec3b41730/docs/screenshots/epic.png",
+        "https://raw.githubusercontent.com/AccentCMS/template-spec-driven-agents/cb601b54d8e30356f5f9c2d41cf308bec3b41730/docs/screenshots/glossary.png",
+        "https://raw.githubusercontent.com/AccentCMS/template-spec-driven-agents/cb601b54d8e30356f5f9c2d41cf308bec3b41730/docs/screenshots/bugs-dark.png"
+      ],
       "tags": [
         "specs",
         "adr",
@@ -46,12 +52,6 @@
       "updated_at": "2026-12-28T13:00:23Z",
       "versions": [
         "0.1.0"
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/AccentCMS/template-spec-driven-agents/cb601b54d8e30356f5f9c2d41cf308bec3b41730/docs/screenshots/features.png",
-        "https://raw.githubusercontent.com/AccentCMS/template-spec-driven-agents/cb601b54d8e30356f5f9c2d41cf308bec3b41730/docs/screenshots/epic.png",
-        "https://raw.githubusercontent.com/AccentCMS/template-spec-driven-agents/cb601b54d8e30356f5f9c2d41cf308bec3b41730/docs/screenshots/glossary.png",
-        "https://raw.githubusercontent.com/AccentCMS/template-spec-driven-agents/cb601b54d8e30356f5f9c2d41cf308bec3b41730/docs/screenshots/bugs-dark.png"
       ]
     },
     {
@@ -78,5 +78,6 @@
     }
   ],
   "generated_at": "2026-12-28T13:03:02Z",
+  "index_signature": "eyJ0eXAiOiJKV1QiLCJhbGciOiJFZERTQSJ9.eyJkb2MiOiIyYzliY2YzZTAyNGYwNjY0NGFlYjc4YWFlZjdkZTFiZDMzZDFkMDhmM2I5ODY3NGQ5YjM2NDA1NjZkMWYyNmNmIn0.6q0SCMvWREMc0WH1csn_BMosEz2A8r-ZP84U8rgdBf-oWnrxXVgQYNSLuI84-b4Cn1MinM6crvnkqGvNSZw4Aw",
   "kind": "template"
 }
