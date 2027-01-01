@@ -8,7 +8,7 @@
   "author": "accentx",
   "contract_version": 2,
   "distribution": "registry",
-  "entry_signature": "eyJ0eXAiOiJKV1QiLCJhbGciOiJFZERTQSJ9.eyJkb2MiOiI1NzZjZjg1ZDhhMGJlMzA5YWE0YmI0MGRhYWJkMTU0ZGY3ZmY2Nzg0YWE1MmI0Y2Q5ODQ0ODQ3NDcyODdkM2EzIn0.qBHvFQDPO-Bgt8jctN1gtdKecgVFBgjh1MPx-U7163hWCv0WCsCBMV1z9jo5dVA4ACsUey47vEdYeUu6-8ytAQ",
+  "entry_signature": "eyJ0eXAiOiJKV1QiLCJhbGciOiJFZERTQSJ9.eyJkb2MiOiJmY2JmYjM3YWU3N2ZkODc0ODNjMDM5YjljOTM1MDYxMjYwYzA0N2YzZmQ1YTgwMmU0YTVhY2EzNmU3Mzk3NDNhIn0.I13TVqpB_9a4n1zy_nI9Tu5Ea2icegAJGJgUBWOvXYL5zpvHaM4tD68lqZVlvweAhuhS04biDB00y36c8fA8BA",
   "kind": "template",
   "name": "starter-site",
   "pricing": {
