@@ -1,25 +1,26 @@
 {
-  "contract_version": 2,
-  "kind": "plugin",
-  "name": "accent-contact",
-  "version": "0.4.0",
   "accent_version": ">=0.26.0",
   "api_version": "0.2.0",
-  "published_at": "2027-01-01T18:09:21Z",
-  "trust": "official",
-  "author": "accentx",
-  "distribution": "registry",
   "artifact": {
-    "url": "https://github.com/AccentCMS/accent-contact/releases/download/v0.4.0/accent-contact-0.4.0.tar.gz",
     "checksum": "sha256:b9c16cfdf8d24c5149acaebd54d651d848c96d7fcae030e7b691038e5d7ca594",
-    "size_bytes": 41555
+    "size_bytes": 41555,
+    "url": "https://github.com/AccentCMS/accent-contact/releases/download/v0.4.0/accent-contact-0.4.0.tar.gz"
   },
-  "pricing": {
-    "model": "free"
-  },
+  "author": "accentx",
+  "contract_version": 2,
+  "distribution": "registry",
+  "entry_signature": "eyJ0eXAiOiJKV1QiLCJhbGciOiJFZERTQSJ9.eyJkb2MiOiI4MzY3MWQ5NDE4NDBlZTIwNWQ2ZDYxZmZhOGFkNjhlMTEyYjExZGUwZjk0NDEwMzQ0MjNmZmZkMDdlODhiZDg0In0.DrOvN1Nzi_MpnlBgdBDFvPXlLJb7R8TNfFZeLvlQf9uHSXmA6fWqbZyyZKtzzqUdirGRzJGHwM1fzdE48TCbAg",
   "islands": [
     "accent-contact:reading-time",
     "accent-contact:word-count"
   ],
+  "kind": "plugin",
+  "name": "accent-contact",
+  "pricing": {
+    "model": "free"
+  },
+  "published_at": "2027-01-01T18:09:21Z",
+  "trust": "official",
+  "version": "0.4.0",
   "yanked": false
 }
