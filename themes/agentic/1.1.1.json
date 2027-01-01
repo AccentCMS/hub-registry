@@ -1,0 +1,20 @@
+{
+  "contract_version": 2,
+  "kind": "theme",
+  "name": "agentic",
+  "version": "1.1.1",
+  "accent_version": ">=0.27.2",
+  "published_at": "2027-01-01T15:48:01Z",
+  "trust": "official",
+  "author": "accentx",
+  "distribution": "registry",
+  "artifact": {
+    "url": "https://github.com/AccentCMS/theme-agentic/releases/download/v1.1.1/agentic-1.1.1.tar.gz",
+    "checksum": "sha256:f40e81568c8443b6be645c1474e5c318a82d0a85afe78af9e8fa8f89472cea00",
+    "size_bytes": 34605
+  },
+  "pricing": {
+    "model": "free"
+  },
+  "yanked": false
+}

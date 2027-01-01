@@ -5,7 +5,7 @@
       "author": "accentx",
       "description": "Blog starter on the Papermood theme: post cards, dark mode, archives, search, and a trilingual interface.",
       "homepage": "https://hub.accentcms.dev/themes/papermood",
-      "latest_version": "1.1.0",
+      "latest_version": "1.1.1",
       "license": "MIT",
       "name": "papermood-blog",
       "pricing": {
@@ -19,10 +19,11 @@
         "starter"
       ],
       "trust": "official",
-      "updated_at": "2026-11-08T20:36:42Z",
+      "updated_at": "2027-01-01T15:48:01Z",
       "versions": [
         "1.0.0",
-        "1.1.0"
+        "1.1.0",
+        "1.1.1"
       ]
     },
     {
@@ -77,7 +78,6 @@
       ]
     }
   ],
-  "generated_at": "2026-12-28T13:03:02Z",
-  "index_signature": "eyJ0eXAiOiJKV1QiLCJhbGciOiJFZERTQSJ9.eyJkb2MiOiIyYzliY2YzZTAyNGYwNjY0NGFlYjc4YWFlZjdkZTFiZDMzZDFkMDhmM2I5ODY3NGQ5YjM2NDA1NjZkMWYyNmNmIn0.6q0SCMvWREMc0WH1csn_BMosEz2A8r-ZP84U8rgdBf-oWnrxXVgQYNSLuI84-b4Cn1MinM6crvnkqGvNSZw4Aw",
+  "generated_at": "2027-01-01T15:49:35Z",
   "kind": "template"
 }

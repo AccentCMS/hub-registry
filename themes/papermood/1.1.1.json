@@ -1,0 +1,20 @@
+{
+  "contract_version": 2,
+  "kind": "theme",
+  "name": "papermood",
+  "version": "1.1.1",
+  "accent_version": ">=0.28.0",
+  "published_at": "2027-01-01T15:48:00Z",
+  "trust": "official",
+  "author": "accentx",
+  "distribution": "registry",
+  "artifact": {
+    "url": "https://github.com/AccentCMS/Papermood/releases/download/v1.1.1/papermood-1.1.1.tar.gz",
+    "checksum": "sha256:fb4fc05cb99c198b79f462a9eac93486642e9e820a9d5815bfdc9dce4d9cd96e",
+    "size_bytes": 36836
+  },
+  "pricing": {
+    "model": "free"
+  },
+  "yanked": false
+}

@@ -5,7 +5,7 @@
       "author": "accentx",
       "description": "Dark-first developer theme with a monochromatic palette and emerald accents.",
       "homepage": "https://accentcms.dev",
-      "latest_version": "1.1.0",
+      "latest_version": "1.1.1",
       "license": "MIT",
       "name": "agentic",
       "pricing": {
@@ -19,10 +19,11 @@
         "sass"
       ],
       "trust": "official",
-      "updated_at": "2026-11-15T18:22:33Z",
+      "updated_at": "2027-01-01T15:48:01Z",
       "versions": [
         "1.0.0",
-        "1.1.0"
+        "1.1.0",
+        "1.1.1"
       ]
     },
     {
@@ -57,7 +58,7 @@
       "author": "accentx",
       "description": "A PaperMod-style blog theme: post cards, dark mode, archives, tags, and client-side search.",
       "homepage": "https://accentcms.github.io/Papermood/",
-      "latest_version": "1.1.0",
+      "latest_version": "1.1.1",
       "license": "MIT",
       "name": "papermood",
       "pricing": {
@@ -72,14 +73,14 @@
         "search"
       ],
       "trust": "official",
-      "updated_at": "2026-11-08T20:22:52Z",
+      "updated_at": "2027-01-01T15:48:00Z",
       "versions": [
         "1.0.0",
-        "1.1.0"
+        "1.1.0",
+        "1.1.1"
       ]
     }
   ],
-  "generated_at": "2026-12-28T13:03:02Z",
-  "index_signature": "eyJ0eXAiOiJKV1QiLCJhbGciOiJFZERTQSJ9.eyJkb2MiOiIxMTg0ZDliZGYxZjEyYzE2NzI1MzhkNDZlZWEzYWIzMDI5NGI5NGZmMThkNzcxMzM5MjEzYTQxMTNiYzA1Yjc2In0.HS6CvybW8mCG-E-pEd5nH8sz3I3DhHzkzJ9qD4nqXvR5WxiEENj2KOSZCqL9gieh96reedkJrbdIj8H89OYwBg",
+  "generated_at": "2027-01-01T15:49:35Z",
   "kind": "theme"
 }
