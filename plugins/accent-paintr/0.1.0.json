@@ -1,0 +1,21 @@
+{
+  "contract_version": 2,
+  "kind": "plugin",
+  "name": "accent-paintr",
+  "version": "0.1.0",
+  "accent_version": ">=0.30.0-rc.9",
+  "api_version": "0.3.0",
+  "published_at": "2026-12-31T17:53:15Z",
+  "trust": "community",
+  "author": "zoosky",
+  "distribution": "registry",
+  "artifact": {
+    "url": "https://github.com/zoosky/accent-paintr/releases/download/plugin-v0.1.0/accent-paintr-0.1.0.tar.gz",
+    "checksum": "sha256:a0e004a0e043bf31d6bbbbbc58ef5fef8162d7fdafad92c3d7dafae651c11a47",
+    "size_bytes": 902834
+  },
+  "pricing": {
+    "model": "free"
+  },
+  "yanked": false
+}
