@@ -1,20 +1,21 @@
 {
+  "accent_version": ">=0.27.2",
+  "artifact": {
+    "checksum": "sha256:f40e81568c8443b6be645c1474e5c318a82d0a85afe78af9e8fa8f89472cea00",
+    "size_bytes": 34605,
+    "url": "https://github.com/AccentCMS/theme-agentic/releases/download/v1.1.1/agentic-1.1.1.tar.gz"
+  },
+  "author": "accentx",
   "contract_version": 2,
+  "distribution": "registry",
+  "entry_signature": "eyJ0eXAiOiJKV1QiLCJhbGciOiJFZERTQSJ9.eyJkb2MiOiJlODM5NDRiYzJiNTQ0MzYxM2RkMDg0MTFhYTE1YWQ0MDkwZWE3MzYzYTk1NWQ4YjJiMmRkODM0ZWNiNjI4MGFlIn0.F0v-UWktuS8jLhN5gaiFaieSeG2sdtDSkCFSYg5yjpnZrze3JN88JGnnCoeRx72LRWtPWRoPqSAzlCC95mZLCA",
   "kind": "theme",
   "name": "agentic",
-  "version": "1.1.1",
-  "accent_version": ">=0.27.2",
-  "published_at": "2027-01-01T15:48:01Z",
-  "trust": "official",
-  "author": "accentx",
-  "distribution": "registry",
-  "artifact": {
-    "url": "https://github.com/AccentCMS/theme-agentic/releases/download/v1.1.1/agentic-1.1.1.tar.gz",
-    "checksum": "sha256:f40e81568c8443b6be645c1474e5c318a82d0a85afe78af9e8fa8f89472cea00",
-    "size_bytes": 34605
-  },
   "pricing": {
     "model": "free"
   },
+  "published_at": "2027-01-01T15:48:01Z",
+  "trust": "official",
+  "version": "1.1.1",
   "yanked": false
 }

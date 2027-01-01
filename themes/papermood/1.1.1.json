@@ -1,20 +1,21 @@
 {
+  "accent_version": ">=0.28.0",
+  "artifact": {
+    "checksum": "sha256:fb4fc05cb99c198b79f462a9eac93486642e9e820a9d5815bfdc9dce4d9cd96e",
+    "size_bytes": 36836,
+    "url": "https://github.com/AccentCMS/Papermood/releases/download/v1.1.1/papermood-1.1.1.tar.gz"
+  },
+  "author": "accentx",
   "contract_version": 2,
+  "distribution": "registry",
+  "entry_signature": "eyJ0eXAiOiJKV1QiLCJhbGciOiJFZERTQSJ9.eyJkb2MiOiI4N2M0NjdjZmVmYTA0ODJjNGNlMDM1MjY4NTA2Zjc5ZjE5OWI3MmNjOGI0NjRlMWU2OWU3M2E3ZGNjNGQ1NDIyIn0.wp5tu-SnQB3MVXHJHdsiTeTjDvp_1EIF66wDTpDJVS9EdGYzDK6dKpTVy_GQLeNKxhS-88jm3j3oC5nfTZuvAw",
   "kind": "theme",
   "name": "papermood",
-  "version": "1.1.1",
-  "accent_version": ">=0.28.0",
-  "published_at": "2027-01-01T15:48:00Z",
-  "trust": "official",
-  "author": "accentx",
-  "distribution": "registry",
-  "artifact": {
-    "url": "https://github.com/AccentCMS/Papermood/releases/download/v1.1.1/papermood-1.1.1.tar.gz",
-    "checksum": "sha256:fb4fc05cb99c198b79f462a9eac93486642e9e820a9d5815bfdc9dce4d9cd96e",
-    "size_bytes": 36836
-  },
   "pricing": {
     "model": "free"
   },
+  "published_at": "2027-01-01T15:48:00Z",
+  "trust": "official",
+  "version": "1.1.1",
   "yanked": false
 }
