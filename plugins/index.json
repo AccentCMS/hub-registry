@@ -31,8 +31,8 @@
       "author": "zoosky",
       "description": "Paints illustrations for articles from a few lines of text, as SVG pictures when the site is built.",
       "homepage": "https://zoosky.github.io/accent-paintr/posts/accent-cms/",
-      "latest_version": "0.1.0",
-      "license": "MIT AND OFL-1.1",
+      "latest_version": "0.2.0",
+      "license": "MIT AND MPL-2.0 AND OFL-1.1",
       "name": "accent-paintr",
       "pricing": {
         "model": "free"
@@ -46,9 +46,10 @@
         "generative-art"
       ],
       "trust": "community",
-      "updated_at": "2026-12-31T17:53:15Z",
+      "updated_at": "2027-01-01T14:21:25Z",
       "versions": [
-        "0.1.0"
+        "0.1.0",
+        "0.2.0"
       ]
     },
     {
@@ -79,7 +80,6 @@
       ]
     }
   ],
-  "generated_at": "2026-12-31T21:41:12Z",
-  "index_signature": "eyJ0eXAiOiJKV1QiLCJhbGciOiJFZERTQSJ9.eyJkb2MiOiIzMWRlMGU4ZDc4NDg0Mzg5NzA3OGExZjcyMmM4OWY0OWQ5OTVjOTFhMWZhYjAyNTcyMDliMmI1NDk0ZDAyMGI3In0.d597-Idz6HT-ea_jH9vKQ_XZoFFgbQMUWLjhKg3ZsYP7QlDnARXN6yMCCw2R8whwfP73umARwPty-iI9Zkf0Dw",
+  "generated_at": "2027-01-01T15:16:48Z",
   "kind": "plugin"
 }
