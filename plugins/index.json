@@ -5,7 +5,7 @@
       "author": "accentx",
       "description": "Contact form with CSRF protection and SMTP delivery.",
       "homepage": "https://accentcms.dev",
-      "latest_version": "0.3.0",
+      "latest_version": "0.4.0",
       "license": "MIT",
       "name": "accent-contact",
       "pricing": {
@@ -20,11 +20,12 @@
         "islands"
       ],
       "trust": "official",
-      "updated_at": "2026-09-06T13:03:16Z",
+      "updated_at": "2027-01-01T18:09:21Z",
       "versions": [
         "0.1.0",
         "0.2.0",
-        "0.3.0"
+        "0.3.0",
+        "0.4.0"
       ]
     },
     {
@@ -80,7 +81,6 @@
       ]
     }
   ],
-  "generated_at": "2027-01-01T15:16:48Z",
-  "index_signature": "eyJ0eXAiOiJKV1QiLCJhbGciOiJFZERTQSJ9.eyJkb2MiOiJmNjBjZGJhOTg4Y2ZmOTI3YTFhMGM0MWNmN2U5MWFiYzEyMDMxM2I0NmJkNDdlOTM3ZDU0ZWI0OWFlMDQ5NWI0In0.oSmHjV139ZRIOCqCEnaJYfmXaE8p_7rPp15T-DSTQkI3Fqq2lcN_og0JmRumTLYXYpwPmRnYy5BBj0GD2VlEAg",
+  "generated_at": "2027-01-01T18:11:10Z",
   "kind": "plugin"
 }

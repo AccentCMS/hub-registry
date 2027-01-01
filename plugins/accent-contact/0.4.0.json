@@ -1,0 +1,25 @@
+{
+  "contract_version": 2,
+  "kind": "plugin",
+  "name": "accent-contact",
+  "version": "0.4.0",
+  "accent_version": ">=0.26.0",
+  "api_version": "0.2.0",
+  "published_at": "2027-01-01T18:09:21Z",
+  "trust": "official",
+  "author": "accentx",
+  "distribution": "registry",
+  "artifact": {
+    "url": "https://github.com/AccentCMS/accent-contact/releases/download/v0.4.0/accent-contact-0.4.0.tar.gz",
+    "checksum": "sha256:b9c16cfdf8d24c5149acaebd54d651d848c96d7fcae030e7b691038e5d7ca594",
+    "size_bytes": 41555
+  },
+  "pricing": {
+    "model": "free"
+  },
+  "islands": [
+    "accent-contact:reading-time",
+    "accent-contact:word-count"
+  ],
+  "yanked": false
+}
