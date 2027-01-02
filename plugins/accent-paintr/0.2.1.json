@@ -1,21 +1,22 @@
 {
-  "contract_version": 2,
-  "kind": "plugin",
-  "name": "accent-paintr",
-  "version": "0.2.1",
   "accent_version": ">=0.30.0-rc.9",
   "api_version": "0.3.0",
-  "published_at": "2027-01-01T18:14:09Z",
-  "trust": "community",
-  "author": "zoosky",
-  "distribution": "registry",
   "artifact": {
-    "url": "https://github.com/zoosky/accent-paintr/releases/download/plugin-v0.2.1/accent-paintr-0.2.1.tar.gz",
     "checksum": "sha256:a54e16d1467008f3cb63587d64e2b0c3949e34eacd389113f3d921e10426b897",
-    "size_bytes": 1436246
+    "size_bytes": 1436246,
+    "url": "https://github.com/zoosky/accent-paintr/releases/download/plugin-v0.2.1/accent-paintr-0.2.1.tar.gz"
   },
+  "author": "zoosky",
+  "contract_version": 2,
+  "distribution": "registry",
+  "entry_signature": "eyJ0eXAiOiJKV1QiLCJhbGciOiJFZERTQSJ9.eyJkb2MiOiI1ZTEzNDUzYjg0MjhkNjQ2MTYzZjM5MTdkZDZmZTRlNGIzODE0ODI3NzkxMjc0YzY4Y2U1ZDAyMjM1N2I5MGViIn0.MveDJGupz5dCYlWeEb2grwOHpOBRYAe9Rf3LpXrpWBAqB6tg_F6bhtutFTPt3fbrKa3Z1bKuOBpVhATy6SikCw",
+  "kind": "plugin",
+  "name": "accent-paintr",
   "pricing": {
     "model": "free"
   },
+  "published_at": "2027-01-01T18:14:09Z",
+  "trust": "community",
+  "version": "0.2.1",
   "yanked": false
 }
